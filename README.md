@@ -32,6 +32,13 @@ Clients that support custom remote servers can use the following configuration w
 }
 ```
 
+## Google Antigravity
+
+Download the [Antigravity package](https://github.com/codelives/lore-studio-plugin/raw/refs/heads/main/downloads/lore-studio-antigravity.zip)
+from this repository. Unzip it to a new directory, enter that directory and run
+`agy plugin validate . --strict`. Install it with `agy plugin install .`.
+The package contains a native Antigravity manifest, one remote server configuration, this guide and the Lore icon.
+
 ## Try a read-only request first
 
 - “내 작품을 보여주고, 첫 작품의 회차별 제작 상태를 정리해 줘. 변경하지 마.”
