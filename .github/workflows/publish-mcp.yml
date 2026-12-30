@@ -1,0 +1,23 @@
+name: Publish Lore Studio to the MCP Registry
+on: workflow_dispatch
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify the MCP publisher and publish the remote server
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o publisher.tar.gz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.59/mcp-publisher_linux_amd64.tar.gz
+          echo "e0ba114f5b674f9284de511a88103fbd9a3ec0020c036638ac755adca86e9808  publisher.tar.gz" | sha256sum --check
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

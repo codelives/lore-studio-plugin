@@ -1,0 +1,17 @@
+{
+  "name": "loretake",
+  "owner": {
+    "name": "Codelive, Inc.",
+    "url": "https://loretake.com",
+    "email": "biz@codelive.co.kr"
+  },
+  "description": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects.",
+  "plugins": [
+    {
+      "name": "lore-studio",
+      "version": "1.0.0",
+      "description": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects.",
+      "source": "./"
+    }
+  ]
+}

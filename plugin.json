@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lore-studio",
+  "version": "1.0.0",
+  "description": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects.",
+  "author": {
+    "name": "Codelive, Inc.",
+    "url": "https://loretake.com",
+    "email": "biz@codelive.co.kr"
+  },
+  "homepage": "https://loretake.com",
+  "repository": "https://github.com/codelives/lore-studio-plugin",
+  "keywords": [
+    "audiobook",
+    "narration",
+    "manuscript",
+    "voice",
+    "sound-effects",
+    "mcp",
+    "lore-studio"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Lore Studio",
+        "shortDescription": "Produce audiobooks in Lore",
+        "longDescription": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects. Connect your Lore account to work in your own workspace. Production jobs can use credits. External publishing requires an eligible linked channel.",
+        "developerName": "Codelive, Inc.",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://loretake.com",
+        "privacyPolicyURL": "https://loretake.com/privacy",
+        "termsOfServiceURL": "https://loretake.com/terms",
+        "defaultPrompt": [
+          "List my works and show which chapters are ready for review.",
+          "Show the Korean narration voices available in my workspace.",
+          "Find a wind sound effect for an audiobook scene."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

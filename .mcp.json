@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lore-studio": {
+      "type": "http",
+      "url": "https://loretake.com/api/mcp"
+    }
+  }
+}

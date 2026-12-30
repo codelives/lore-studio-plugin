@@ -1,0 +1,27 @@
+{
+  "name": "lore-studio",
+  "version": "1.0.0",
+  "description": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects.",
+  "author": {
+    "name": "Codelive, Inc.",
+    "url": "https://loretake.com",
+    "email": "biz@codelive.co.kr"
+  },
+  "homepage": "https://loretake.com",
+  "repository": "https://github.com/codelives/lore-studio-plugin",
+  "keywords": [
+    "audiobook",
+    "narration",
+    "manuscript",
+    "voice",
+    "sound-effects",
+    "mcp",
+    "lore-studio"
+  ],
+  "displayName": "Lore Studio",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/codelives/lore-studio-plugin#readme",
+  "supportUrl": "https://loretake.com/contact",
+  "privacyPolicyUrl": "https://loretake.com/privacy",
+  "termsOfServiceUrl": "https://loretake.com/terms"
+}

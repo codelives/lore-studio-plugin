@@ -1,0 +1,10 @@
+{
+  "name": "lore-studio",
+  "version": "1.0.0",
+  "description": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects.",
+  "mcpServers": {
+    "lore-studio": {
+      "httpUrl": "https://loretake.com/api/mcp"
+    }
+  }
+}
