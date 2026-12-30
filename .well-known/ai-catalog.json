@@ -1,0 +1,17 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "identifier": "https://github.com/codelives/lore-studio-plugin",
+    "displayName": "Lore Studio by Codelive",
+    "documentationUrl": "https://github.com/codelives/lore-studio-plugin#readme"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:loretake.com:mcp:lore-studio",
+      "type": "application/mcp-server+json",
+      "url": "https://raw.githubusercontent.com/codelives/lore-studio-plugin/main/server.json",
+      "displayName": "Lore Studio",
+      "description": "Produce audiobooks from manuscripts. Manage scripts, character voices and sound effects."
+    }
+  ]
+}
